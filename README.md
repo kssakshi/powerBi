@@ -78,45 +78,45 @@ The dashboard is contained on **Page 1** with **12 visual elements** and uses a 
 
 ---
 
-### Visual 1 — Popular Courses *(Bar Chart)*
+### Visual 1: Popular Courses (Bar Chart)
 - **Fields:** `Course Type` (axis) | `Count of CourseID` (values)
 - **Sorted:** Descending by course count
 - **Purpose:** Shows the distribution of course types across categories to reveal which formats are most prevalent and where gaps exist
 
 ---
 
-### Visual 2 — Average Course Viewers by Language and Sub-Category *(Clustered Column Chart)*
+### Visual 2: Average Course Viewers by Language and Sub-Category (Clustered Column Chart)
 - **Fields:** `Sub-Category` (axis) | `Language` (legend) | `Sum of Number of viewers` (values)
 - **Purpose:** Reveals viewer engagement patterns by language within each sub-category, guiding content localisation decisions
 
 ---
 
-### Visual 3 — Demanding Skills *(Word Cloud)*
+### Visual 3: Demanding Skills (Word Cloud)
 - **Field:** `Skills`
 - **Purpose:** Visually highlights the most frequently taught skills across the dataset — larger words = higher frequency, making in-demand skills immediately apparent at a category level
 
 ---
 
-### Visual 4 — Course Distribution by Language *(Pie Chart)*
+### Visual 4: Course Distribution by Language (Pie Chart)
 - **Fields:** `Language` | `Count of CourseID`
 - **Sorted:** Descending by course count
 - **Purpose:** Illustrates the proportion of courses available in each language to identify language coverage gaps
 
 ---
 
-### Visual 5 — Top 5 Categories: Language Preferences *(Matrix Table)*
+### Visual 5: Top 5 Categories: Language Preferences (Matrix Table)
 - **Fields:** `Category` (rows) | `Language` (columns) | `Rank_category_by_avg_views` (values)
 - **Purpose:** For the top 5 categories ranked by average views, shows how learner language preferences vary — enabling targeted localisation strategy
 
 ---
 
-### Visual 6 — Average Viewers by Subtitle Language Count *(Line Chart)*
+### Visual 6: Average Viewers by Subtitle Language Count (Line Chart)
 - **Fields:** `Subtitles_lang_count` (X-axis) | `Sum of Number of viewers` (Y-axis)
 - **Purpose:** Investigates the relationship between subtitle availability (measured as count of subtitle languages offered) and viewer engagement
 
 ---
 
-### Visual 7 — Top Instructors by Rating *(Static Table)*
+### Visual 7: Top Instructors by Rating (Static Table)
 - **Fields:** `Instructors` | `Instructor_rating`
 - **Sorted:** Descending by `Instructor_rating`
 - **Filtered by:** Sub-Category slicer
@@ -124,20 +124,20 @@ The dashboard is contained on **Page 1** with **12 visual elements** and uses a 
 
 ---
 
-### Visual 8 — Average Viewers by Course Duration *(Line Chart)*
+### Visual 8: Average Viewers by Course Duration (Line Chart)
 - **Fields:** `Duration_in_Hours` (X-axis) | `Count of Number of viewers` (Y-axis)
 - **Purpose:** Explores how course length (standardised to hours) correlates with viewer count, helping determine optimal course duration per category
 
 ---
 
-### Visual 9 — Skill Variety vs. Viewership *(Matrix Table)*
+### Visual 9: Skill Variety vs. Viewership (Matrix Table)
 - **Fields:** `Category` | `Sub-Category` | `Min(Count of Skills)` | `Count of Duration_in_Hours`
 - **Sorted:** Ascending by Category
 - **Purpose:** Examines whether categories/sub-categories with a greater variety of skills taught attract more viewership
 
 ---
 
-### Visual 10 — Branding & Background *(Textbox + Static Images)*
+### Visual 10 — Branding & Background (Textbox + Static Images)
 - Custom teal background images for professional dashboard aesthetics
 - Textbox used for dashboard title/header
 
