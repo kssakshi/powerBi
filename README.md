@@ -1,22 +1,22 @@
- EdTech Course Analysis — Power BI Dashboard
+ EdTech Course Analysis Power BI Dashboard
  A data-driven Power BI dashboard built for an EdTech startup to uncover growth opportunities in recorded lectures, with a primary focus on category-wise analysis.
  *Project Overview*
-An EdTech startup aiming to grow its recorded lecture offerings collected data from various online education platforms. This Power BI project transforms that raw data into a **single-page, interactive dashboard** with 10 visuals, a custom Word Cloud, and two slicers — all designed to support strategic content decisions.
+An EdTech startup aiming to grow its recorded lecture offerings collected data from various online education platforms. This Power BI project transforms that raw data into a **single-page, interactive dashboard** with 10 visuals, a custom Word Cloud, and two slicers all designed to support strategic content decisions.
 Problem Statement
 
 The startup needed answers to 9 business questions, all with a **category-first lens**:
 
-1. **Course Type Distribution** — What types of courses exist across categories, and how many courses exist per category and sub-category?
-2. **Average Views** — What are the average views per category, sub-category, and language?
-3. **In-Demand Skills** — Which skills are most commonly taught per category, aligned with job market demand?
-4. **Language Distribution** — How are courses distributed across languages?
-5. **Language Preferences (Top 5 Categories)** — For the top 5 categories by viewer preference, what languages do learners prefer?
-6. **Subtitles vs. Views** — Does the availability of subtitles influence the number of views?
-7. **Top 3 Instructors** — Who are the top 3 instructors per category and sub-category by rating? *(Static visual)*
-8. **Course Duration vs. Views** — How does course length relate to viewership?
-   - Month-based courses → **1 month = 60 hours**
-   - Flexible schedule courses → standardised to **200 hours**
-9. **Skill Variety vs. Viewership** — Does offering a wider variety of skills within a category/sub-category impact views?
+1. **Course Type Distribution**:- What types of courses exist across categories, and how many courses exist per category and sub-category?
+2. **Average Views**:- What are the average views per category, sub-category, and language?
+3. **In-Demand Skills**:- Which skills are most commonly taught per category, aligned with job market demand?
+4. **Language Distribution**:- How are courses distributed across languages?
+5. **Language Preferences (Top 5 Categories)**:- For the top 5 categories by viewer preference, what languages do learners prefer?
+6. **Subtitles vs. Views**:- Does the availability of subtitles influence the number of views?
+7. **Top 3 Instructors**:- Who are the top 3 instructors per category and sub-category by rating? *(Static visual)*
+8. **Course Duration vs. Views**:- How does course length relate to viewership?
+   - Month-based courses - **1 month = 60 hours**
+   - Flexible schedule courses - standardised to **200 hours**
+9. **Skill Variety vs. Viewership**:- Does offering a wider variety of skills within a category/sub-category impact views?
 
 Data Model
 
@@ -49,8 +49,8 @@ Data Cleaning & Transformation
 All cleaning and transformation was performed in **Power Query**:
 
 **Duration Standardisation**
-- Courses listed in months → converted as **1 month = 60 hours**
-- Courses with a **flexible** schedule → standardised to **200 hours**
+- Courses listed in months - converted as **1 month = 60 hours**
+- Courses with a **flexible** schedule - standardised to **200 hours**
 - A new column `Duration_in_Hours` was created with all durations as a unified numeric value
 
 **Subtitle Processing**
